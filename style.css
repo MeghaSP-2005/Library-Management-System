@@ -1,0 +1,21 @@
+/* ==== Delete Button ==== */
+.delete-btn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+.delete-btn:hover {
+  background: darkred;
+  transform: scale(1.05);
+}
+
+/* Table Rows */
+.table tr:hover {
+  background: #f1f5ff;
+  transition: 0.3s;
+}
